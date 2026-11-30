@@ -1,7 +1,7 @@
 {
  "https://155api.com/api.php/provide/vod/?ac=list": true,
  "https://jkunzyapi.com/api.php/provide/vod/?ac=list": true,
- "https://lbapi9.com/api.php/provide/vod/?ac=list": false,
+ "https://lbapi9.com/api.php/provide/vod/?ac=list": true,
  "https://slapibf.com/api.php/provide/vod/?ac=list": true,
  "https://api.ddapi.cc/api.php/provide/vod/?ac=list": true,
  "https://vnzyz.com/api.php/provide/vod/?ac=list": true,
@@ -36,7 +36,7 @@
  "https://suoniapi.com/api.php/provide/vod/?ac=list": true,
  "https://taopianapi.com/cjapi/mc/vod/json.html": true,
  "http://ffzy1.tv/api.php/provide/vod/": true,
- "https://lzizy1.com/api.php/provide/vod/": false,
+ "https://lzizy1.com/api.php/provide/vod/": true,
  "https://49zy1.com/api.php/provide/vod/?ac=list": false,
  "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list": false,
  "https://caiji.qhzyapi.com/api.php/provide/vod/": false,
