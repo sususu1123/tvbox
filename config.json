@@ -19,6 +19,14 @@
    "filterable": 1
   },
   {
+   "key": "aosikazy.com",
+   "name": "奥斯卡",
+   "type": 1,
+   "api": "https://aosikazy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "filterable": 1
+  },
+  {
    "key": "senlinzy.com",
    "name": "♥森林(直连)",
    "type": 1,

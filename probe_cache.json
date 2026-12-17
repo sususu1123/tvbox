@@ -1,7 +1,7 @@
 {
  "https://155api.com/api.php/provide/vod/?ac=list": true,
  "https://jkunzyapi.com/api.php/provide/vod/?ac=list": true,
- "https://aosikazy.com/api.php/provide/vod/": false,
+ "https://aosikazy.com/api.php/provide/vod/": true,
  "https://slapibf.com/api.php/provide/vod/?ac=list": true,
  "https://api.ddapi.cc/api.php/provide/vod/?ac=list": true,
  "https://vnzyz.com/api.php/provide/vod/?ac=list": true,
